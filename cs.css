@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+}
+
+main {
+    flex: 1;
+}
+
+.buts a:hover {
+    color: white !important;
+    background-color: blue !important;
+}
+
+#prod-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    column-gap: 100px;
+
+}
+
+.prod-card {
+    width: 350px;
+    margin: 5% auto 20px;
+    border: 1px solid yellow;
+    text-align: center;
+    border-radius: 20px;
+    height: 670px;
+    box-shadow: 5px 7px 15px pink;
+}
+
+.imgid {
+    margin-top: 25px;
+}
+
+.card-butts {
+    display: flex;
+    justify-content: space-evenly;
+
+
+}
+
+.card-butts button {
+    border-radius: 10px;
+    padding: 15px;
+    color: white;
+    background-color: black;
+
+}
+
+header {
+    background-color: rgb(193, 143, 190);
+}
+
+footer {
+    margin-top: 30px;
+    background-color: rgb(200, 214, 216);
+    padding: 15px
+}
+
+ul.head-acc .btn-hover:hover,
+.btn-hover:hover {
+    background-color: #0e0c0c;
+    color: white
+}
+
+.btn-hover {
+    color: #050506;
+    text-decoration: none;
+}
+
+.btn-hover:hover {
+    background-color: #050506;
+    /* Bootstrap primary blue */
+    color: #fff;
+    /* white text */
+    border-color: #0c0c0c;
+    /* border matches background */
+
+    /* remove underline on hover */
+}
+
+.cart-butt:hover {
+    background-color: grey;
+    
+    color: whitek;
+    
+}
+
+@media (max-width:991px) {
+    .custom-width {
+        width: 100%;
+    }
+
+    .summt {
+
+        margin-top: 70px;
+    }
+}
+
+@media (min-width:992px) {
+    .custom-width {
+        width: 75%;
+    }
+}
+
+@media (max-width:440px) {
+    #butmove {
+        display: grid !important;
+        width: 100% !important;
+        /* override inline width */
+    }
+}
+"Improved styling in About page section"
